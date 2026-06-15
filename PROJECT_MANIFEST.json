@@ -1,0 +1,23 @@
+{
+  "name": "CareDoc AI",
+  "files": [
+    ".env.example",
+    "Dockerfile",
+    "README.md",
+    "backend/__init__.py",
+    "backend/config.py",
+    "backend/main.py",
+    "backend/schemas.py",
+    "backend/services/asr.py",
+    "backend/services/evaluation.py",
+    "backend/services/llm.py",
+    "backend/services/pipeline.py",
+    "backend/services/validation.py",
+    "docker-compose.yml",
+    "requirements.txt",
+    "sample_data/sample_ground_truth.json",
+    "sample_data/sample_transcript.txt",
+    "tests/test_validation.py",
+    "ui/streamlit_app.py"
+  ]
+}

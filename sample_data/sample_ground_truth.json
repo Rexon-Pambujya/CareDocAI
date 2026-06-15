@@ -1,0 +1,34 @@
+{
+  "resident_id": "1042",
+  "resident_name": null,
+  "shift_date": null,
+  "care_activities": [
+    "hygiene",
+    "repositioned",
+    "vitals checked"
+  ],
+  "observations": [
+    {
+      "type": "pain",
+      "detail": "Pain reported as mild",
+      "severity": "medium"
+    },
+    {
+      "type": "vital_signs",
+      "detail": "Temperature was normal",
+      "severity": "low"
+    }
+  ],
+  "medications": [
+    "Paracetamol"
+  ],
+  "incidents": [],
+  "follow_up_actions": [
+    "Monitor resident"
+  ],
+  "risk_flags": [
+    "fall risk"
+  ],
+  "confidence": 1.0,
+  "source_notes": "Resident 1042 was assisted with morning hygiene and repositioned twice. Pain reported as mild. Vitals checked and temperature was normal. Paracetamol given after breakfast. No incidents today. Monitor resident for mobility and fall risk."
+}
